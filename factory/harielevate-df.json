@@ -1,0 +1,15 @@
+{
+	"name": "harielevate-df",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "centralus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "a49d4435-000c-4d6f-8244-be629464e4b7",
+		"tenantId": "33febef4-642a-4874-8074-39d09a4b182c"
+	}
+}
